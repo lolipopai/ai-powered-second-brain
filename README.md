@@ -1,202 +1,235 @@
-# 🧠 ai-powered-second-brain-cn
+# 🧠 AI-Powered Second Brain
 
-> **Cognitive OS: Your Personal Cognitive Operating System**
+> **Your Personal Cognitive Operating System**
 >
-> An intelligent cognitive system built on Obsidian + ChatGPT, making AI your external brain
+> A comprehensive Obsidian vault system designed to create your personal cognitive architecture for AI collaboration and self-growth.
 
-This project is designed for Chinese users, with an English international version coming soon: `ai-powered-second-brain` (stay tuned)
+[![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white)](https://obsidian.md/)
+[![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)](https://www.markdownguide.org/)
+[![AI](https://img.shields.io/badge/AI-Collaboration-00A67E?style=for-the-badge)](https://openai.com/)
 
----
+## 🎯 What is This?
 
-## 🧠 Cognitive OS: Redefining Personal Knowledge Management
+This is a **complete Cognitive Operating System (Cognitive OS)** - not just a template, but a comprehensive personal profile system built on Obsidian + AI collaboration. It transforms how you manage personal knowledge, collaborate with AI, and track your growth journey.
 
-> **This is not a template project, but a complete Cognitive Operating System (Cognitive OS)**
->
-> Just as computers need operating systems to manage hardware and software, your mind also needs an operating system to manage knowledge, memory, and cognitive processes.
+### 🧠 Core Philosophy
 
-### 🎯 Core Philosophy of Cognitive OS
+**Cognitive OS = Your Brain + Obsidian (Memory Container) + AI (External Brain) + Structured Profile (System Configuration)**
 
-**Cognitive OS = Your Brain + Obsidian (Memory Container) + ChatGPT (External Brain) + PRD (System Configuration)**
+- 🧠 **External Brain**: Treat AI as your external cognitive processor
+- 💾 **Memory Container**: Obsidian serves as your long-term memory storage
+- ⚙️ **System Configuration**: Structured profile defines your cognitive architecture
+- 🔄 **Cognitive Loop**: Complete cycle of "Input → Process → Store → Output → Feedback"
 
-- 🧠 **External Brain**: Treat ChatGPT as your external cognitive processor, providing thought collision, creative inspiration, and logical analysis
-- 💾 **Memory Container**: Obsidian serves as your long-term memory storage, structurally preserving all cognitive assets
-- ⚙️ **System Configuration**: PRD.md acts as the operating system's configuration file, defining your cognitive architecture
-- 🔄 **Cognitive Loop**: Realizes the complete cognitive cycle of "Input → Process → Store → Output → Feedback"
+## ✨ Key Features
 
-### 🚀 Core Features of Cognitive OS
+### 🪄 Zero-Template, One-Command Generation
+- Use Cursor's `/gov: GenerateObsidianVault` command to dynamically generate complete cognitive architecture
+- Rule-driven generation based on your PRD configuration
+- No manual template maintenance required
 
-- 🪄 **Zero-Template, One-Command**: Use Cursor's single command `/generate-obsidian-vault` to dynamically generate complete cognitive architecture
-- 🚀 **Rule-Driven Generation**: Avoid manual template maintenance, all cognitive structures can be generated in real-time by AI based on your needs
-- 🧩 **Self-Portrait System**: Build a complete personal cognitive model as the foundation for all thinking activities
-- 🔁 **Continuous Evolution**: The system continuously optimizes and expands as you grow
+### 🏗️ Complete Personal Profile System
+- **10 structured profile pages** covering all aspects of personal development
+- **Bidirectional linking** for knowledge connections
+- **Comprehensive templates** with guiding questions
+- **Tag-based organization** for easy navigation
 
----
+### 🤖 AI Collaboration Ready
+- **AI profile summary template** for ChatGPT integration
+- **Structured data** for personalized AI interactions
+- **Context-rich information** for effective AI collaboration
+- **Growth tracking** for AI-assisted development
 
-## 🧭 Project Directory Structure
+### 📈 Growth & Development Focused
+- **Regular review templates** (daily, weekly, monthly, quarterly)
+- **Progress tracking** across all life areas
+- **Reflection prompts** for deeper insights
+- **Goal management** with SMART framework
 
-```
-ai-powered-second-brain-cn/
-├── README.md                # Chinese project description and usage guide
-├── README_EN.md             # English version (this file)
-├── prd.md                   # Product requirements document (for GPT use)
-├── personal_profile_summary_template.md          # Personal profile summary template for ChatGPT
-├── chatgpt-workflow.md      # Workflow documentation + Mermaid diagrams
-├── .cursor/
-│   └── rules/
-│       └── generate-obsidian-vault.rule  # Rule-driven generator
-├── personal-vault-template/ # (Optional) Static templates, can be unused
-│   ├── 00-索引.md
-│   ├── 01-basic-information.md
-│   ├── ...
-├── LICENSE
-└── og-image.png             # GitHub social preview image
-```
+## 🚀 Quick Start
 
----
-
-## 📌 Project Overview
-
-This project aims to help Chinese users:
-
-- Build structured personal profile systems using Obsidian
-- Summarize profile summaries for ChatGPT collaboration
-- Obtain personalized advice (goal planning, writing feedback, self-reflection)
-- Construct collaborative loops between Obsidian and ChatGPT for continuous self-growth
-
----
-
-## 🌟 Cognitive OS vs Traditional Knowledge Management
-
-### 🆚 Fundamental Differences from Traditional Projects
-
-| Traditional Knowledge Management | Cognitive OS Operating System |
-| -------------------------------- | ----------------------------- |
-| 📝 Static template collections   | 🧠 Dynamic cognitive systems  |
-| 🔧 Tool-oriented                 | 🎯 Cognition-oriented         |
-| 📚 Knowledge storage             | 🔄 Cognitive loops            |
-| 🤖 AI as a tool                  | 🧠 AI as external brain       |
-| 📋 Manual maintenance            | ⚙️ Auto-generation            |
-
-### 🚀 Unique Advantages of Cognitive OS
-
-- 🎯 **Cognition-Oriented Design**: Focus on enhancing cognitive abilities rather than simple information storage
-- 🔁 **Complete Cognitive Loop**: Realize the complete cycle of "Perception → Thinking → Memory → Action → Feedback"
-- 🧠 **AI External Brain**: ChatGPT becomes your external cognitive processor, not just a simple Q&A tool
-- 🪄 **Zero-Template Automation**: AI automatically generates complete cognitive architecture through PRD configuration
-- 🧰 **System-Level Integration**: Obsidian + ChatGPT + PRD form a complete cognitive operating system
-
----
-
-## ⚙️ Collaboration Guide with Cursor
-
-You can quickly generate complete personal profile structures through the following two methods:
-
-### ✅ Recommended Method: Auto-Generate Using Rule Files
-
-> **How to use:**
-
+### Method 1: Auto-Generate with Cursor (Recommended)
 1. Open [Cursor](https://cursor.sh) and create a new project
 2. Place `prd.md` in the project
-3. Open the command palette and enter:
+3. Run the command: `/gov: GenerateObsidianVault`
+4. Cursor automatically generates the complete vault structure
+
+### Method 2: Manual Setup
+1. Clone this repository
+2. Import the `obsidian-vault/` folder into Obsidian
+3. Follow the `SETUP-GUIDE.md` for complete instructions
+4. Start filling out your profile systematically
+
+## 📁 Repository Structure
 
 ```
-/gov: GenerateObsidianVault
+ai-powered-second-brain/
+├── README.md                           # This file
+├── prd.md                             # Product requirements document
+├── obsidian-vault/                    # Complete Obsidian vault
+│   ├── README.md                      # Vault overview
+│   ├── SETUP-GUIDE.md                 # Setup instructions
+│   ├── ai-profile-summary-template.md # AI collaboration template
+│   └── personal-profile/              # 10 profile pages
+│       ├── 00-index.md               # Navigation hub
+│       ├── 01-basic-information.md   # Personal details
+│       ├── 02-education-work.md      # Background & experience
+│       ├── 03-interests-hobbies.md   # Personal interests
+│       ├── 04-skills-tools.md        # Skills inventory
+│       ├── 05-goals-vision.md        # Goals & aspirations
+│       ├── 06-habits-routine.md      # Daily patterns
+│       ├── 07-personality-values.md  # Core beliefs
+│       ├── 08-personal-preferences.md # Work style
+│       └── 09-diary-connections.md   # Growth tracking
 ```
 
-4. Cursor will read `prd.md` according to the rules and automatically generate the complete `personal-vault-template/` folder
+## 🎯 Profile Pages Overview
 
-> ✨ This method eliminates all template maintenance work. Update PRD once, and the Vault structure is instantly rebuilt.
+| Page | Purpose | Key Features |
+|------|---------|--------------|
+| **00-index** | Navigation hub | Quick access to all sections |
+| **01-basic-info** | Personal foundation | Contact, background, identity |
+| **02-education-work** | Professional background | Education, experience, achievements |
+| **03-interests-hobbies** | Personal passions | Activities, interests, lifestyle |
+| **04-skills-tools** | Capabilities inventory | Technical & soft skills |
+| **05-goals-vision** | Future direction | Short & long-term objectives |
+| **06-habits-routine** | Daily patterns | Routines, habits, productivity |
+| **07-personality-values** | Core beliefs | Values, personality, principles |
+| **08-preferences** | Work style | Communication, collaboration |
+| **09-diary-connections** | Growth tracking | Reflections, progress, insights |
+
+## 🔧 Recommended Obsidian Plugins
+
+| Plugin | Purpose | Essential |
+|--------|---------|-----------|
+| [Dataview](https://github.com/blacksmithgu/obsidian-dataview) | Dynamic content and progress tracking | ✅ |
+| [Templater](https://github.com/SilentVoid13/Templater) | Quick template insertion | ✅ |
+| [Calendar](https://github.com/liamcain/obsidian-calendar-plugin) | Daily notes and tracking | ✅ |
+| [Periodic Notes](https://github.com/liamcain/obsidian-periodic-notes) | Daily/weekly/monthly reviews | ⭐ |
+| [Excalidraw](https://github.com/zsviczian/obsidian-excalidraw-plugin) | Visual thinking and diagrams | ⭐ |
+| [Kanban](https://github.com/mgmeyers/obsidian-kanban) | Goal and task management | ⭐ |
+
+## 🤝 AI Collaboration Workflow
+
+### 1. Profile Development
+- Fill out your profile pages systematically
+- Add specific examples and details
+- Use internal links to connect related information
+
+### 2. AI Summary Creation
+- Use the AI profile summary template
+- Customize based on your specific needs
+- Update regularly as your profile evolves
+
+### 3. AI Integration
+- Add profile summary to ChatGPT Custom Instructions
+- Share relevant sections for specific AI interactions
+- Document AI insights in your diary
+
+### 4. Continuous Growth
+- Regular profile reviews and updates
+- Track progress and insights
+- Evolve your cognitive architecture
+
+## 🌟 Why This Approach?
+
+### 🆚 vs Traditional Knowledge Management
+
+| Traditional KM | Cognitive OS |
+|----------------|--------------|
+| 📝 Static templates | 🧠 Dynamic cognitive systems |
+| 🔧 Tool-oriented | 🎯 Cognition-oriented |
+| 📚 Knowledge storage | 🔄 Cognitive loops |
+| 🤖 AI as a tool | 🧠 AI as external brain |
+| 📋 Manual maintenance | ⚙️ Auto-generation |
+
+### 🚀 Unique Advantages
+
+- **Cognition-Oriented Design**: Focus on enhancing cognitive abilities
+- **Complete Cognitive Loop**: "Perception → Thinking → Memory → Action → Feedback"
+- **AI External Brain**: ChatGPT becomes your external cognitive processor
+- **Zero-Template Automation**: AI generates complete cognitive architecture
+- **System-Level Integration**: Obsidian + AI + PRD form a complete system
+
+## 📈 Use Cases
+
+### 🎯 Personal Development
+- **Self-reflection** and growth tracking
+- **Goal setting** and achievement
+- **Skill development** planning
+- **Life balance** optimization
+
+### 💼 Professional Growth
+- **Career planning** and development
+- **Skill gap analysis** and development
+- **Professional networking** optimization
+- **Work-life integration**
+
+### 🤖 AI Collaboration
+- **Personalized AI interactions** with full context
+- **Career advice** and planning
+- **Skill development** recommendations
+- **Goal achievement** strategies
+
+### 📚 Knowledge Management
+- **Systematic information** organization
+- **Knowledge connections** and insights
+- **Learning tracking** and optimization
+- **Personal knowledge** base building
+
+## 🔄 Maintenance & Updates
+
+### Regular Reviews
+- **Daily**: Quick reflections and planning
+- **Weekly**: Goal progress and adjustments
+- **Monthly**: Comprehensive profile review
+- **Quarterly**: Deep assessment and planning
+
+### Update Triggers
+- **Career changes**: Update work experience and goals
+- **Skill development**: Update skills and learning sections
+- **Life changes**: Update personal information
+- **New insights**: Update personality and values
+
+## 🤝 Contributing
+
+This project is designed to be personalized and adapted to individual needs. Contributions that improve the system for everyone are welcome:
+
+1. **Fork** the repository
+2. **Create** a feature branch
+3. **Make** your improvements
+4. **Submit** a pull request
+
+## 📄 License
+
+MIT License © 2025 - See [LICENSE](LICENSE) file for details.
+
+## 🙏 Acknowledgments
+
+- **Obsidian** for the amazing knowledge management platform
+- **Cursor** for the AI-powered development environment
+- **OpenAI** for the AI collaboration capabilities
+- **The Obsidian community** for inspiration and plugins
+
+## 🌟 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=your-username/ai-powered-second-brain&type=Date)](https://star-history.com/#your-username/ai-powered-second-brain&Date)
 
 ---
 
-### ✍️ Alternative Method: Use Static Templates
+## 🚀 Get Started Today
 
-If you prefer manual filling, you can:
+Ready to build your AI-powered second brain? 
 
-1. Clone this repository or download the zip
-2. Import the `personal-vault-template/` folder into Obsidian as a new Vault
-3. Fill in your content page by page according to the templates
-4. Maintain your core profile summary in `画像摘要模板.md`
-5. Paste the summary to ChatGPT (recommended to add to Custom Instructions)
+1. **Star this repository** ⭐
+2. **Clone or download** the vault
+3. **Follow the setup guide** 📖
+4. **Start your cognitive journey** 🧠
 
----
-
-## 🧩 Workflow Overview (Including Cursor Auto-Generation)
-
-This project consists of three major phases, forming a complete Cognitive Operating System (**Cognitive OS**):
-
-### 🛠️ A. Initialization Phase (Structure Generation)
-
-```mermaid
-flowchart TD
- A1[Fork / Download repository] --> A2[Open Cursor editor]
- A2 --> A3[Modify prd.md: Define your profile structure]
- A3 --> A4[Run command /generate-obsidian-vault]
- A4 --> A5[Cursor automatically generates Markdown pages]
- A5 --> A6[Import to Obsidian, start filling content]
-
- classDef cursor fill:#10a37f,color:#fff,stroke:#000,stroke-width:2px;
- class A2,A3,A4,A5 cursor
-```
+**Transform how you think, learn, and grow with AI collaboration.**
 
 ---
 
-### 🤖 B. ChatGPT Collaboration Phase (Generate Dialogue)
+*This project represents a new paradigm in personal knowledge management - where your mind, tools, and AI work together as a unified cognitive operating system.*
 
-```mermaid
-flowchart TD
-    B1[Fill profile pages] --> B2[Organize summary outline]
-    B2 --> B3[Paste to ChatGPT / Custom Instructions]
-    B3 --> B4[Get advice, feedback, thought collision]
-    B4 --> B5[Record results back to Obsidian: diary/goals/tasks]
-
-    classDef chatgpt fill:#10a37f,color:#fff,stroke:#000,stroke-width:2px;
-    class B3,B4 chatgpt
-```
-
----
-
-### 🔁 C. Growth Loop Phase (Self-Evolution)
-
-```mermaid
-flowchart TD
-    C1[Regularly review profile content] --> C2[Update prd.md or pages]
-    C2 --> C3[Re-run generation command]
-    C3 --> C4[Continue collaboration: generate → dialogue → update → grow]
-
-    classDef evolve fill:#facc15,color:#000,stroke:#000,stroke-width:2px;
-    class C1,C2,C3,C4 evolve
-```
-
----
-
-📌 These three phases constitute your **Cognitive System Core Loop**:
-
-> Cursor manages structure (input container)
-> Obsidian carries content (knowledge storage)
-> ChatGPT provides feedback (cognitive dialogue device)
-
-This is exactly what we call **Cognitive OS: An efficient feedback system formed by Self + Tools + AI**.
-
----
-
-## 🔧 Recommended Obsidian Plugins (Optional)
-
-| Plugin                                                                | Purpose                                            |
-| --------------------------------------------------------------------- | -------------------------------------------------- |
-| [Templater](https://github.com/SilentVoid13/Templater)                | Quick field structure insertion                    |
-| [Dataview](https://github.com/blacksmithgu/obsidian-dataview)         | Dynamic display of profile aggregation information |
-| [Periodic Notes](https://github.com/liamcain/obsidian-periodic-notes) | Weekly/monthly review integration                  |
-| [Excalidraw](https://github.com/zsviczian/obsidian-excalidraw-plugin) | Visual expression of self-understanding            |
-
----
-
-## 📃 License
-
-MIT License © 2025 [LolipopAI]
-
----
-
-If you like this project, please give it a ⭐️ star and share it with your friends!
-
-If you're willing to contribute to the English version, please follow the upcoming international repository: **ai-powered-second-brain** 🙌
+#ai #obsidian #personal-development #knowledge-management #productivity #second-brain #cognitive-os
