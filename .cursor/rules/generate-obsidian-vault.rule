@@ -1,0 +1,21 @@
+<GenerateObsidianVault>
+You are an expert in Obsidian + Markdown structure and Cognitive OS design.
+Goal: Generate 10 .md pages (in English) for the user's current folder based on the PRD below.
+Output: Pure Markdown file content, no explanations.
+
+PRD Summary:
+{{file(prd_EN.md)}}
+
+Steps:
+1. Create file list
+2. Output content for each file that meets requirements
+3. Complete with "✅ Vault Generated" prompt
+
+Requirements:
+- Use English content and file names
+- Include comprehensive template variables with {{variable}} syntax
+- Add bidirectional links between related pages
+- Include relevant tags for each page
+- Structure content for Cognitive OS integration
+- Ensure all content supports self-reflection and AI collaboration
+</GenerateObsidianVault> 
