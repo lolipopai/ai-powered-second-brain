@@ -202,7 +202,9 @@ This project is designed to be personalized and adapted to individual needs. Con
 
 ## 📄 License
 
-MIT License © 2025 - See [LICENSE](LICENSE) file for details.
+MIT License © 2025 LolipopAI - See [LICENSE](LICENSE) file for details.
+
+This project is open source and available under the MIT License, allowing you to use, modify, and distribute the code freely while maintaining attribution to LolipopAI.
 
 ## 🙏 Acknowledgments
 
