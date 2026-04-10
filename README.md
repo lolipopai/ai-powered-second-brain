@@ -6,7 +6,7 @@
 
 [![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white)](https://obsidian.md/)
 [![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)](https://www.markdownguide.org/)
-[![AI](https://img.shields.io/badge/AI-Collaboration-00A67E?style=for-the-badge)](https://openai.com/)
+[![AI](https://img.shields.io/badge/AI-Collaboration-00A67E?style=for-the-badge)](https://www.anthropic.com/claude-code)
 
 ## 🎯 What is This?
 
@@ -35,7 +35,8 @@ This is a **complete Cognitive Operating System (Cognitive OS)** - not just a te
 - **Tag-based organization** for easy navigation
 
 ### 🤖 AI Collaboration Ready
-- **AI profile summary template** for ChatGPT integration
+- **Claude Code direct vault access** — Claude reads and writes vault files natively from the terminal
+- **AI profile summary template** for Claude Code and ChatGPT integration
 - **Structured data** for personalized AI interactions
 - **Context-rich information** for effective AI collaboration
 - **Growth tracking** for AI-assisted development
@@ -122,8 +123,23 @@ ai-powered-second-brain/
 - Update regularly as your profile evolves
 
 ### 3. AI Integration
-- Add profile summary to ChatGPT Custom Instructions
+
+#### Method: Claude Code Direct Vault Access (Recommended)
+Claude Code can work directly on your vault folder via the terminal — no copy-pasting required:
+```bash
+cd ~/your-obsidian-vault
+claude
+# Claude Code can now directly read/write all vault files
+```
+- Claude Code maintains context across your entire vault
+- It can read, write, and reorganize files autonomously
+- Run multi-file refactors (e.g., updating all profile pages at once)
+
+#### Alternative: ChatGPT Custom Instructions
+- Copy your profile summary and add it to ChatGPT Custom Instructions
 - Share relevant sections for specific AI interactions
+
+#### General
 - Document AI insights in your diary
 
 ### 4. Continuous Growth
@@ -147,7 +163,7 @@ ai-powered-second-brain/
 
 - **Cognition-Oriented Design**: Focus on enhancing cognitive abilities
 - **Complete Cognitive Loop**: "Perception → Thinking → Memory → Action → Feedback"
-- **AI External Brain**: ChatGPT becomes your external cognitive processor
+- **AI External Brain**: Claude Code (or ChatGPT) becomes your external cognitive processor
 - **Zero-Template Automation**: AI generates complete cognitive architecture
 - **System-Level Integration**: Obsidian + AI + PRD form a complete system
 
@@ -210,7 +226,8 @@ This project is open source and available under the MIT License, allowing you to
 
 - **Obsidian** for the amazing knowledge management platform
 - **Cursor** for the AI-powered development environment
-- **OpenAI** for the AI collaboration capabilities
+- **Anthropic** for Claude Code and AI collaboration capabilities
+- **OpenAI** for ChatGPT integration
 - **The Obsidian community** for inspiration and plugins
 
 ## 🌟 Star History
