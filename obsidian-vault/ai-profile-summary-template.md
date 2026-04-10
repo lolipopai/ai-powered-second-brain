@@ -2,7 +2,23 @@
 
 > **Your Personal Profile for AI Collaboration**
 >
-> This template provides a comprehensive summary of your personal profile for effective AI collaboration. Use this as a foundation for ChatGPT interactions and customize it based on your filled profile pages.
+> This template provides a comprehensive summary of your personal profile for effective AI collaboration. Use this as a foundation for Claude Code and ChatGPT interactions, and customize it based on your filled profile pages.
+
+## 🚀 Claude Code Direct Access
+
+> **With Claude Code, you don't need to paste this summary manually.** Claude Code has direct filesystem access to your vault and can read all profile files natively.
+>
+> ```bash
+> cd ~/your-obsidian-vault   # replace with your actual vault path
+> claude
+> # Example: "Read my profile pages and summarize my goals and skills"
+> ```
+>
+> **Install:** [Claude Code documentation](https://docs.anthropic.com/en/docs/claude-code/overview) — CLI install, setup, and first run.
+>
+> Anything under your vault folder may be readable when the tool accesses files there; use a path you are comfortable exposing to the tool.
+>
+> For ChatGPT or other AI tools, copy the relevant sections below into your Custom Instructions or conversation.
 
 ## 👤 Personal Foundation
 

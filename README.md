@@ -6,7 +6,7 @@
 
 [![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white)](https://obsidian.md/)
 [![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)](https://www.markdownguide.org/)
-[![AI](https://img.shields.io/badge/AI-Collaboration-00A67E?style=for-the-badge)](https://openai.com/)
+[![AI](https://img.shields.io/badge/AI-Collaboration-00A67E?style=for-the-badge)](https://www.anthropic.com/claude-code)
 
 ## 🎯 What is This?
 
@@ -35,7 +35,8 @@ This is a **complete Cognitive Operating System (Cognitive OS)** - not just a te
 - **Tag-based organization** for easy navigation
 
 ### 🤖 AI Collaboration Ready
-- **AI profile summary template** for ChatGPT integration
+- **Claude Code direct vault access** — Claude reads and writes vault files natively from the terminal
+- **AI profile summary template** for Claude Code and ChatGPT integration
 - **Structured data** for personalized AI interactions
 - **Context-rich information** for effective AI collaboration
 - **Growth tracking** for AI-assisted development
@@ -73,7 +74,7 @@ ai-powered-second-brain/
 │   └── personal-profile/              # 10 profile pages
 │       ├── 00-index.md               # Navigation hub
 │       ├── 01-basic-information.md   # Personal details
-│       ├── 02-education-work.md      # Background & experience
+│       ├── 02-education-work-experience.md # Background & experience
 │       ├── 03-interests-hobbies.md   # Personal interests
 │       ├── 04-skills-tools.md        # Skills inventory
 │       ├── 05-goals-vision.md        # Goals & aspirations
@@ -89,7 +90,7 @@ ai-powered-second-brain/
 |------|---------|--------------|
 | **00-index** | Navigation hub | Quick access to all sections |
 | **01-basic-info** | Personal foundation | Contact, background, identity |
-| **02-education-work** | Professional background | Education, experience, achievements |
+| **02-education-work-experience** | Professional background | Education, experience, achievements |
 | **03-interests-hobbies** | Personal passions | Activities, interests, lifestyle |
 | **04-skills-tools** | Capabilities inventory | Technical & soft skills |
 | **05-goals-vision** | Future direction | Short & long-term objectives |
@@ -122,8 +123,26 @@ ai-powered-second-brain/
 - Update regularly as your profile evolves
 
 ### 3. AI Integration
-- Add profile summary to ChatGPT Custom Instructions
+
+#### Method: Claude Code Direct Vault Access (Recommended)
+Claude Code can work directly on your vault folder via the terminal — no copy-pasting required:
+```bash
+cd ~/your-obsidian-vault   # replace with your actual vault path
+claude
+# Claude Code can now directly read/write all vault files
+```
+**Install:** [Claude Code documentation](https://docs.anthropic.com/en/docs/claude-code/overview) — CLI install, setup, and first run.
+
+- When you run Claude Code from your vault directory, it can read and update multiple files there (like any local CLI tool; session limits apply).
+- It can read, write, and reorganize files in that folder based on your prompts and tool permissions.
+- Run multi-file refactors (e.g., updating all profile pages at once).
+- Treat your vault path as sensitive: anything under that folder may be readable when the tool accesses your files.
+
+#### Alternative: ChatGPT Custom Instructions
+- Copy your profile summary and add it to ChatGPT Custom Instructions
 - Share relevant sections for specific AI interactions
+
+#### General
 - Document AI insights in your diary
 
 ### 4. Continuous Growth
@@ -147,7 +166,7 @@ ai-powered-second-brain/
 
 - **Cognition-Oriented Design**: Focus on enhancing cognitive abilities
 - **Complete Cognitive Loop**: "Perception → Thinking → Memory → Action → Feedback"
-- **AI External Brain**: ChatGPT becomes your external cognitive processor
+- **AI External Brain**: Claude Code (or ChatGPT) becomes your external cognitive processor
 - **Zero-Template Automation**: AI generates complete cognitive architecture
 - **System-Level Integration**: Obsidian + AI + PRD form a complete system
 
@@ -202,7 +221,7 @@ This project is designed to be personalized and adapted to individual needs. Con
 
 ## 📄 License
 
-MIT License © 2025 LolipopAI - See [LICENSE](LICENSE) file for details.
+MIT License © 2026 LolipopAI - See [LICENSE](LICENSE) file for details.
 
 This project is open source and available under the MIT License, allowing you to use, modify, and distribute the code freely while maintaining attribution to LolipopAI.
 
@@ -210,7 +229,8 @@ This project is open source and available under the MIT License, allowing you to
 
 - **Obsidian** for the amazing knowledge management platform
 - **Cursor** for the AI-powered development environment
-- **OpenAI** for the AI collaboration capabilities
+- **Anthropic** for Claude Code and AI collaboration capabilities
+- **OpenAI** for ChatGPT integration
 - **The Obsidian community** for inspiration and plugins
 
 ## 🌟 Star History
