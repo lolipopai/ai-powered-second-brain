@@ -1,8 +1,8 @@
 # 🧠 AI-Powered Second Brain
 
-> **Your Personal Cognitive Operating System**
+> **Describe yourself in `prd.md` → run one command → get a full personalized Obsidian vault**
 >
-> A comprehensive Obsidian vault system designed to create your personal cognitive architecture for AI collaboration and self-growth.
+> An AI-powered generator that builds your personal Cognitive Operating System — a complete Obsidian vault tailored to you, ready for AI collaboration and self-growth.
 
 [![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white)](https://obsidian.md/)
 [![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)](https://www.markdownguide.org/)
@@ -10,7 +10,9 @@
 
 ## 🎯 What is This?
 
-This is a **complete Cognitive Operating System (Cognitive OS)** - not just a template, but a comprehensive personal profile system built on Obsidian + AI collaboration. It transforms how you manage personal knowledge, collaborate with AI, and track your growth journey.
+This is an **AI-powered vault generator** that creates a complete Cognitive Operating System (Cognitive OS) personalized to you. Define who you are in a `prd.md` spec, run a single command in Cursor, and get a fully structured Obsidian vault — profile pages, review templates, AI collaboration prompts, and all.
+
+> **⚠️ What this is NOT:** This is not a generic notes app or a static template you fill in by hand. It is a *generator* — your `prd.md` drives the output.
 
 ### 🧠 Core Philosophy
 
@@ -49,17 +51,21 @@ This is a **complete Cognitive Operating System (Cognitive OS)** - not just a te
 
 ## 🚀 Quick Start
 
-### Method 1: Auto-Generate with Cursor (Recommended)
 1. Open [Cursor](https://cursor.sh) and create a new project
-2. Place `prd.md` in the project
+2. Place your `prd.md` in the project (customize it to describe yourself)
 3. Run the command: `/gov: GenerateObsidianVault`
 4. Cursor automatically generates the complete vault structure
+5. Open the generated `obsidian-vault/` folder in Obsidian — done!
 
-### Method 2: Manual Setup
+<details>
+<summary>Alternative: Manual Setup (use the included vault as-is)</summary>
+
 1. Clone this repository
 2. Import the `obsidian-vault/` folder into Obsidian
 3. Follow the `SETUP-GUIDE.md` for complete instructions
 4. Start filling out your profile systematically
+
+</details>
 
 ## 📁 Repository Structure
 
@@ -244,9 +250,9 @@ This project is open source and available under the MIT License, allowing you to
 Ready to build your AI-powered second brain? 
 
 1. **Star this repository** ⭐
-2. **Clone or download** the vault
-3. **Follow the setup guide** 📖
-4. **Start your cognitive journey** 🧠
+2. **Edit `prd.md`** to describe yourself
+3. **Run the generator** in Cursor
+4. **Open your new vault** in Obsidian 🧠
 
 **Transform how you think, learn, and grow with AI collaboration.**
 
