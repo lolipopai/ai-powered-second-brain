@@ -14,6 +14,10 @@
 > # Example: "Read my profile pages and summarize my goals and skills"
 > ```
 >
+> **Install:** [Claude Code documentation](https://docs.anthropic.com/en/docs/claude-code/overview) — CLI install, setup, and first run.
+>
+> Anything under your vault folder may be readable when the tool accesses files there; use a path you are comfortable exposing to the tool.
+>
 > For ChatGPT or other AI tools, copy the relevant sections below into your Custom Instructions or conversation.
 
 ## 👤 Personal Foundation

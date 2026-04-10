@@ -74,7 +74,7 @@ ai-powered-second-brain/
 │   └── personal-profile/              # 10 profile pages
 │       ├── 00-index.md               # Navigation hub
 │       ├── 01-basic-information.md   # Personal details
-│       ├── 02-education-work.md      # Background & experience
+│       ├── 02-education-work-experience.md # Background & experience
 │       ├── 03-interests-hobbies.md   # Personal interests
 │       ├── 04-skills-tools.md        # Skills inventory
 │       ├── 05-goals-vision.md        # Goals & aspirations
@@ -90,7 +90,7 @@ ai-powered-second-brain/
 |------|---------|--------------|
 | **00-index** | Navigation hub | Quick access to all sections |
 | **01-basic-info** | Personal foundation | Contact, background, identity |
-| **02-education-work** | Professional background | Education, experience, achievements |
+| **02-education-work-experience** | Professional background | Education, experience, achievements |
 | **03-interests-hobbies** | Personal passions | Activities, interests, lifestyle |
 | **04-skills-tools** | Capabilities inventory | Technical & soft skills |
 | **05-goals-vision** | Future direction | Short & long-term objectives |
@@ -131,9 +131,12 @@ cd ~/your-obsidian-vault   # replace with your actual vault path
 claude
 # Claude Code can now directly read/write all vault files
 ```
-- Claude Code maintains context across your entire vault
-- It can read, write, and reorganize files autonomously
-- Run multi-file refactors (e.g., updating all profile pages at once)
+**Install:** [Claude Code documentation](https://docs.anthropic.com/en/docs/claude-code/overview) — CLI install, setup, and first run.
+
+- When you run Claude Code from your vault directory, it can read and update multiple files there (like any local CLI tool; session limits apply).
+- It can read, write, and reorganize files in that folder based on your prompts and tool permissions.
+- Run multi-file refactors (e.g., updating all profile pages at once).
+- Treat your vault path as sensitive: anything under that folder may be readable when the tool accesses your files.
 
 #### Alternative: ChatGPT Custom Instructions
 - Copy your profile summary and add it to ChatGPT Custom Instructions
@@ -218,7 +221,7 @@ This project is designed to be personalized and adapted to individual needs. Con
 
 ## 📄 License
 
-MIT License © 2025 LolipopAI - See [LICENSE](LICENSE) file for details.
+MIT License © 2026 LolipopAI - See [LICENSE](LICENSE) file for details.
 
 This project is open source and available under the MIT License, allowing you to use, modify, and distribute the code freely while maintaining attribution to LolipopAI.
 
