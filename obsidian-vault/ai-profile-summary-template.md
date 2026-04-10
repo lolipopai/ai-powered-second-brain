@@ -9,7 +9,7 @@
 > **With Claude Code, you don't need to paste this summary manually.** Claude Code has direct filesystem access to your vault and can read all profile files natively.
 >
 > ```bash
-> cd ~/your-obsidian-vault
+> cd ~/your-obsidian-vault   # replace with your actual vault path
 > claude
 > # Example: "Read my profile pages and summarize my goals and skills"
 > ```

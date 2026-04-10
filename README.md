@@ -127,7 +127,7 @@ ai-powered-second-brain/
 #### Method: Claude Code Direct Vault Access (Recommended)
 Claude Code can work directly on your vault folder via the terminal — no copy-pasting required:
 ```bash
-cd ~/your-obsidian-vault
+cd ~/your-obsidian-vault   # replace with your actual vault path
 claude
 # Claude Code can now directly read/write all vault files
 ```
