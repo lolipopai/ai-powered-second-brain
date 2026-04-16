@@ -216,6 +216,17 @@ claude
 - **Life changes**: Update personal information
 - **New insights**: Update personality and values
 
+## 📐 Vault Design Patterns
+
+Real-world architectural patterns for building and evolving your vault:
+
+| Pattern | Description |
+|---|---|
+| [Raw + Clean Two-Layer Architecture](docs/vault-design-patterns.md#pattern-1-raw--clean-two-layer-architecture) | Separate unfiltered capture (Journals) from structured knowledge (Clean/) |
+| [Progressive Vault Optimization](docs/vault-design-patterns.md#pattern-2-progressive-vault-optimization) | Evolve your vault incrementally without big-bang migrations |
+
+→ [Read all patterns](docs/vault-design-patterns.md)
+
 ## 🤝 Contributing
 
 This project is designed to be personalized and adapted to individual needs. Contributions that improve the system for everyone are welcome:
@@ -261,3 +272,4 @@ Ready to build your AI-powered second brain?
 *This project represents a new paradigm in personal knowledge management - where your mind, tools, and AI work together as a unified cognitive operating system.*
 
 #ai #obsidian #personal-development #knowledge-management #productivity #second-brain #cognitive-os
+
